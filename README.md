@@ -4,7 +4,7 @@ API desenvolvida em ASP.NET Core para cadastro e gerenciamento de ferramentas in
 
 ## 🚀 Tecnologias
 
-- ASP.NET Core 7
+- ASP.NET Core 8
 - C#
 - Swagger / Swashbuckle
 - Injeção de Dependência
@@ -69,6 +69,8 @@ FerramentasSolution/
 
 `DELETE /ferramentas/{id}`
 
+Os dados ficam em memória e são perdidos quando a API é encerrada.
+
 ## 📚 Enum `TipoFerramenta`
 
 | Valor | Tipo        |
@@ -80,22 +82,22 @@ FerramentasSolution/
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/seuusuario/ferramentas-api.git
+   git clone https://github.com/051bruno/ferramentas-api-csharp.git
    ```
 
 2. Vá para a pasta:
    ```bash
-   cd FerramentasSolution/FerramentasAPI
+   cd ferramentas-api-csharp/FerramentasSolution/FerramentasAPI
    ```
 
 3. Rode o projeto:
    ```bash
-   dotnet run
+   dotnet run --launch-profile http
    ```
 
 4. Acesse o Swagger em:
    ```
-   [https://localhost:44393/swagger]
+   http://localhost:5044/swagger
    ```
 
 ## 🧪 Testes
@@ -104,4 +106,4 @@ A API pode ser testada diretamente pelo Swagger UI com os exemplos fornecidos ac
 
 ---
 
-📌 Feito com por Bruno  
+Feito por Bruno Bueno · [LinkedIn](https://www.linkedin.com/in/051bruno)  
